@@ -43,8 +43,11 @@ aws s3 cp "$build_dir/assets/" "s3://$domain/assets/" --recursive --region "$reg
 aws s3api put-object --region "$region" --bucket "$domain" --expected-bucket-owner "$account" \
   --key index.html --body "$build_dir/index.html" --content-type 'text/html; charset=utf-8' \
   --cache-control 'no-cache' >/dev/null
+aws s3api put-object --region "$region" --bucket "$domain" --expected-bucket-owner "$account" \
+  --key privacy.html --body "$build_dir/privacy.html" --content-type 'text/html; charset=utf-8' \
+  --cache-control 'no-cache' >/dev/null
 invalidation=$(aws cloudfront create-invalidation --distribution-id "$distribution" \
-  --paths / /index.html --query 'Invalidation.Id' --output text)
+  --paths / /index.html /privacy.html --query 'Invalidation.Id' --output text)
 aws cloudfront wait invalidation-completed --distribution-id "$distribution" --id "$invalidation"
 
 # Check the public response against the exact files uploaded.
@@ -66,6 +69,8 @@ else
   curl "${curl_options[@]}" "https://$domain/" -o "$build_dir/served.html"
 fi
 cmp "$build_dir/index.html" "$build_dir/served.html"
+curl "${curl_options[@]}" "https://$domain/privacy.html" -o "$build_dir/served-privacy.html"
+cmp "$build_dir/privacy.html" "$build_dir/served-privacy.html"
 for asset in "$build_dir"/assets/*; do
   curl "${curl_options[@]}" \
     "https://$domain/assets/${asset##*/}" -o "$build_dir/served-asset"

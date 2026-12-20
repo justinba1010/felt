@@ -1,0 +1,11 @@
+.expo/
+/ios/
+/android/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+*.ipa
+*.aab
+.env*.local

@@ -11,3 +11,5 @@ Your browser does the calculations and saves your settings on your device. This 
 Run `npm ci`, then run `npm run dev`. Open the local address that Vite shows.
 
 Run `npm run build` to make the static files in `dist/`.
+
+The [Expo app](mobile/README.md) uses the same blackjack model for iPhone and Android.
