@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
-import { ActivityIndicator, KeyboardAvoidingView, Linking, Platform, ScrollView, StatusBar, Text, View } from 'react-native'
+import { ActivityIndicator, Image, KeyboardAvoidingView, Linking, Platform, ScrollView, StatusBar, Text, View } from 'react-native'
 import AsyncStorage from '@react-native-async-storage/async-storage'
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context'
 import { createStrategy, defaultRules, dealerRanks, tableMomentsForUpcard } from '../src/strategy'
@@ -96,6 +96,7 @@ function RuleEditor({ rules, preset, applyPreset, changeRule, close }) {
 function Methodology({ close }) {
   return (
     <Sheet title="How Felt works" close={close}>
+      <Text style={styles.text}>Felt is an offline blackjack calculator. Enter a hand to compare plays, explore the strategy chart or estimate how a session might unfold.</Text>
       <Panel title="Strategy">
         <Text style={styles.text}>Felt starts with a fresh shoe and removes the cards in the hand and the dealer upcard. The dealer checks for blackjack before play. Aces can be split once. Split estimates hold the remaining rank mix fixed across the split hands.</Text>
         <Text style={styles.text}>Expected value measures profit per unit of the original bet, including extra bets for doubles and splits. The strategy chart shows representative hands. The hand analyzer uses the exact ranks you enter.</Text>
@@ -159,7 +160,10 @@ function Felt() {
       <StatusBar barStyle="light-content" />
       <KeyboardAvoidingView style={styles.shell} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <View style={[styles.header, styles.row]}>
-          <Text accessibilityRole="header" style={styles.brand}>♠ Felt</Text>
+          <View style={styles.wordmark}>
+            <Image source={require('./assets/icon.png')} style={styles.logo} accessible={false} />
+            <Text accessibilityRole="header" style={styles.brand}>Felt</Text>
+          </View>
           <View style={styles.choices}>
             <Button label="Method" accessibilityLabel="How Felt works" onPress={() => setSheet('method')} />
             <Button label="Rules" accessibilityLabel="Table rules" onPress={() => setSheet('rules')} />

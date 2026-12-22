@@ -18,16 +18,15 @@ Open the Hand, Strategy, and Session tabs. Test a named rules preset, open a mat
 
 ## Build and submit
 
-Use `dev.jbaum.felt` for the new iOS and Android app records, or update both identifiers in `app.json` before the first store build if you already reserved others. Run the following from `mobile/` and link the app to your Expo account when prompted.
+Felt is linked to `@justinba1010/felt-blackjack` on Expo. Both platforms use `dev.jbaum.felt`. Run these commands from `mobile/` for new releases.
 
 ```sh
 npx eas-cli@latest login
-npx eas-cli@latest build:configure
-npx eas-cli@latest build --platform all --profile production
-npx eas-cli@latest submit --platform ios --latest
+npx eas-cli@latest build --platform ios --profile production --auto-submit
+npx eas-cli@latest build --platform android --profile production
 ```
 
 - **Apple** — Test the signed build in TestFlight. In App Store Connect, complete the listing, screenshots, privacy and age-rating questions, then submit for review. [Expo iOS submission](https://docs.expo.dev/submit/ios/)
-- **Google Play** — Upload the signed Android app bundle to an internal or closed testing track. Complete the store listing, screenshots, Data safety, and content rating forms before production. New personal accounts may need a closed test with 12 testers for 14 days. [Android upload](https://docs.expo.dev/submit/android-manual/), [Play testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465)
+- **Google Play** — Create the app in Play Console and connect a Google service account to EAS. Run `npx eas-cli@latest submit --platform android --profile production --id BUILD_ID` with the Android build ID to create an internal testing draft. Review and roll out the draft in Play Console. [Expo setup](https://docs.expo.dev/submit/android/), [manual upload](https://docs.expo.dev/submit/android-manual/), [Play testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465)
 
 Use `https://blackjack.jbaum.dev/privacy.html` as the privacy policy URL. Felt is an offline blackjack analysis tool. It takes hypothetical inputs and does not accept bets, transfer money, or give prizes. Use the actual app behavior when you complete the store questionnaires.

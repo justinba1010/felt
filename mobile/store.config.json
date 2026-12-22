@@ -1,0 +1,31 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "version": "1.0",
+    "categories": ["EDUCATION", "REFERENCE"],
+    "info": {
+      "en-US": {
+        "title": "Felt: Blackjack Strategy",
+        "subtitle": "Hand odds & session estimates",
+        "promoText": "Would you split two tens against a dealer 2? Compare the expected value of each play, then change the table rules and see what moves.",
+        "description": "Study a blackjack hand one decision at a time. Enter your cards and the dealer’s upcard to see which play has the highest expected value and how much separates it from the alternatives.\n\nCOMPARE YOUR OPTIONS\nSee the chances of a win, push or loss. Compare standing, hitting, doubling, splitting and surrendering when the rules allow. Switch between betting units and dollar amounts.\n\nEXPLORE THE STRATEGY CHART\nTap a matchup to open it in the hand analyzer. Change the number of decks, the dealer’s soft 17 rule, blackjack payouts or splitting rules to see how the numbers change.\n\nLOOK BEYOND ONE HAND\nEnter a hypothetical bankroll, wager, table pace and session length. Explore expected loss per hour, the range of possible ending balances and the chance of running out of funds.\n\nFelt works offline. No account, ads or tracking. Your settings stay on your device.\n\nFelt is an educational calculator. It does not accept bets or award prizes. Estimates depend on the selected rules and model assumptions. Split and session results are approximations.",
+        "keywords": [
+          "probability",
+          "odds",
+          "calculator",
+          "expected value",
+          "variance",
+          "house edge",
+          "bankroll",
+          "cards",
+          "chart",
+          "math",
+          "soft 17"
+        ],
+        "privacyPolicyUrl": "https://blackjack.jbaum.dev/privacy.html",
+        "marketingUrl": "https://blackjack.jbaum.dev/",
+        "supportUrl": "https://github.com/justinba1010/felt/issues"
+      }
+    }
+  }
+}

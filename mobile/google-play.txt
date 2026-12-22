@@ -1,0 +1,18 @@
+Felt: Blackjack Strategy
+
+Compare blackjack plays, explore strategy charts and estimate session risk.
+
+Study a blackjack hand one decision at a time. Enter your cards and the dealer’s upcard to see which play has the highest expected value and how much separates it from the alternatives.
+
+COMPARE YOUR OPTIONS
+See the chances of a win, push or loss. Compare standing, hitting, doubling, splitting and surrendering when the rules allow. Switch between betting units and dollar amounts.
+
+EXPLORE THE STRATEGY CHART
+Tap a matchup to open it in the hand analyzer. Change the number of decks, the dealer’s soft 17 rule, blackjack payouts or splitting rules to see how the numbers change.
+
+LOOK BEYOND ONE HAND
+Enter a hypothetical bankroll, wager, table pace and session length. Explore expected loss per hour, the range of possible ending balances and the chance of running out of funds.
+
+Felt works offline. No account, ads or tracking. Your settings stay on your device.
+
+Felt is an educational calculator. It does not accept bets or award prizes. Estimates depend on the selected rules and model assumptions. Split and session results are approximations.

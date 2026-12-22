@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "Felt",
+    "description": "Compare blackjack plays, explore strategy charts and estimate session outcomes offline.",
     "slug": "felt-blackjack",
     "version": "1.0.0",
     "orientation": "default",
@@ -20,6 +21,12 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#14271e"
       }
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "508c5e2b-8202-4280-9075-1608d062324b"
+      }
+    },
+    "owner": "justinba1010"
   }
 }

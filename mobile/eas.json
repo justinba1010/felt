@@ -1,5 +1,11 @@
 {
   "cli": { "appVersionSource": "remote" },
+  "submit": {
+    "production": {
+      "ios": { "ascAppId": "6850879721" },
+      "android": { "track": "internal", "releaseStatus": "draft" }
+    }
+  },
   "build": {
     "preview": { "distribution": "internal" },
     "production": { "autoIncrement": true }
